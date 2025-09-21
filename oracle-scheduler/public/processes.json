@@ -1,0 +1,252 @@
+[
+  {
+    "SCHEDULE_PROCESSES": "Load and Index Master Geography Hierarchy",
+    "INPUT_PARAMETER_VALUE": "Country Level 2",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Load and Index Job Requisitions",
+    "INPUT_PARAMETER_VALUE": "Drop and Recreate Index",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Load and Index Candidates",
+    "INPUT_PARAMETER_VALUE": "Drop and Recreate Index Process",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-savedsearch",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-person",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-job",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-position",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-location",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-organization",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-learn-acl",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-wlf-recommendationprofile",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-wlf-recommendation",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-requisition",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-jobapplication",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-irc-candidates",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS job to create index definition and perform initial ingest to OSCS",
+    "INPUT_PARAMETER_VALUE": "fa-hcm-grc-accessrequests",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Bulk-Assign Roles to a User",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "As needed, for assigning roles to multiple users."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Synchronize Notifications in the Worklist",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 15 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Create Ge Aham Geography Data",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Validate Geographies",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "ESS process to create data for fields in Autocomplete",
+    "INPUT_PARAMETER_VALUE": "ORA_FND_KF_WORK_STRUCTURES",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Perform Recruiting Candidate Duplicate Check",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Perform Recruiting Candidate Duplicate Merge",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Manage Recruiting Configuration Settings",
+    "INPUT_PARAMETER_VALUE": "All",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Post a Job Requisition",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "As needed, no scheduling needed. Occurs automatically whenever a user takes an action on a job requisition."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Move Candidates to HR",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "As needed, no scheduling needed. This action is automatically performed when a candidate in the Offer-Accepted state is moved into the HR phase using the 'Move to HR' action."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Purge Job Application Attachments",
+    "INPUT_PARAMETER_VALUE": "Purge all attachments for job applications in a terminal state for more than specified number of days.",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Weekly"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Perform Recruiting Candidate Selection Process Actions in Bulk",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "As needed, no scheduling needed. Occurs automatically whenever a user takes an action on many candidate job applications at once."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Perform Recruiting Candidate Selection Process Actions",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 5 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Perform Recruiting Candidate Selection Process Offer Actions",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 15 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Prepare Campaign Email",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 30 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Process Recruiting Job Alerts",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Publish Job Requisitions",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 15 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Purge Processed Internal Recruiting Data",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Weekly for optimal performance. Schedule when usage on the system is low. For example, scheduling every Saturday at 10:00 pm."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Recruiting Job Offer Expiration Date Alert",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Campaign Email",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 30 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Candidate Screening Requests to Partners",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 10 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Draft Application Reminder Notifications and Automatically Confirm Applications",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 5 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Interview Feedback Respondent Request Expiring Notification",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Interview Reminder Notification",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 15 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Job Application Notification",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 5 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Send Requisition Posting Expiration Date Notification",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Synchronize Interview Details with External Calendars",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 10 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Synchronize LinkedIn Data",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every hour"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Synchronize Recruiting Activity Center Action Item",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Synchronize Recruiting Data for Candidate Recommendations",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every hour"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Track Campaign Email Delivery",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Every 30 minutes"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Update Date When Last Retrieved",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily, to support generating reports for OFCCP."
+  },
+  {
+    "SCHEDULE_PROCESSES": "Update Job Application Questionnaire",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "Daily"
+  },
+  {
+    "SCHEDULE_PROCESSES": "Migrate Employment Data",
+    "INPUT_PARAMETER_VALUE": "",
+    "RECOMMENDED_SCHEDULING_FREQUENCY": "One Time"
+  }
+]
